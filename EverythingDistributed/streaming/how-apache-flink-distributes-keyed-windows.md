@@ -457,7 +457,7 @@ The mesh network approach allows Flink to achieve better load distribution and c
 
 
 {% hint style="info" %}
-Now we see how Flink distribute work among node with consistent hash, but one important assumption that we have not explored here is that for that to work all the node in the cluster MUST have the same version of cluster topology (\~ who is the members of the cluster). See [apache-flink-architecture.md](streaming-processing/apache-flink-architecture.md "mention") to see how Flink ensure that
+Now we see how Flink distribute work among node with consistent hash, but one important assumption that we have not explored here is that for that to work all the node in the cluster MUST have the same version of cluster topology (\~ who is the members of the cluster). See [apache-flink-architecture.md](apache-flink-architecture.md "mention") to see how Flink ensure that
 {% endhint %}
 
 

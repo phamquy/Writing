@@ -80,7 +80,7 @@ new primitives, and ends with "this gets its own article."
   - Why session-time auth is too coarse and per-tool-call auth is the new
     granularity.
   - Why static API keys are now a "machine-speed kill chain."
-- Pointer: [*IAM in Multi- and Autonomous-Agent Systems*](iam-in-multi-and-autonomous-agent-systems.md) — already published.
+- Pointer: [*IAM in Multi- and Autonomous-Agent Systems*](../AI_ML/agents/iam-in-multi-and-autonomous-agent-systems.md) — already published.
 
 ### 3.4 Pillar 4 — Availability, resiliency, durability, performance
 
@@ -130,7 +130,7 @@ A bulleted list pointing to each future deep-dive, with a one-line hook:
 
 - *Distributed LLM Serving* — KV cache, prefix routing, GPU autoscaling.
 - *Agent Topologies and Coordination* — orchestrator/worker, peer, pipeline.
-- [IAM in Multi- and Autonomous-Agent Systems](iam-in-multi-and-autonomous-agent-systems.md) — already up.
+- [IAM in Multi- and Autonomous-Agent Systems](../AI_ML/agents/iam-in-multi-and-autonomous-agent-systems.md) — already up.
 - *Reliability for Probabilistic Systems* — correctness SLOs, eval-as-tests.
 - *Cost as an SLI* — token budgets, runaway-agent kill switches.
 - *Observability for Agent Stacks* — traces across model, agent, and tool.
