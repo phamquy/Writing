@@ -43,10 +43,10 @@ site:
       content:
         directory: ./AI_ML
         language: en
-    # InterviewPrep is edited in GitBook only and has no folder in this repository.
     - type: space
       key: interviewprep
       title: InterviewPrep
       path: interviewprep
       content:
-        directory: null
+        directory: ./InterviewPrep
+        language: en

@@ -11,6 +11,7 @@ Source for my GitBook site, [Engineering Notes](https://jkorp.gitbook.io/enginee
 | [SystemDesign](SystemDesign/README.md) | System Design | Design principles, building blocks, storage internals, ad tech and RTB case studies, testing and cost |
 | [Programming](Programming/README.md) | Programming | Concurrency, Python, Rust, Java, compilers and LLVM, quantum computing |
 | [AI_ML](AI_ML/README.md) | AI/ML | A2A protocol, agents, LLMs |
+| [InterviewPrep](InterviewPrep/README.md) | InterviewPrep | Coding interview patterns and data structures. Generated from the CodingDSA notebooks by `tools/notebooks_to_interviewprep.py`; edit the notebooks, not these pages |
 | [swiftvn](swiftvn/README.md) | Swift.vn (separate site) | Swift language guide in Vietnamese |
 
 [drafts](drafts/README.md) holds unpublished work and is not synced to GitBook.
