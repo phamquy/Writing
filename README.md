@@ -9,7 +9,7 @@ Source for my GitBook site, [Engineering Notes](https://jkorp.gitbook.io/enginee
 | [misc](misc/README.md) | Home (site root) | The site's landing page only |
 | [EverythingDistributed](EverythingDistributed/README.md) | Everything distributed | Distributed systems: foundations (consistency, ordering, transactions), resilience, streaming and message brokers |
 | [SystemDesign](SystemDesign/README.md) | System Design | Design principles, building blocks, storage internals, ad tech and RTB case studies, testing and cost |
-| [Python](Python/README.md) | Programming | Concurrency, Python, Rust, Java, compilers and LLVM, quantum computing. The folder keeps the name `Python` because that is what the space is bound to |
+| [Programming](Programming/README.md) | Programming | Concurrency, Python, Rust, Java, compilers and LLVM, quantum computing |
 | [AI_ML](AI_ML/README.md) | AI/ML | A2A protocol, agents, LLMs |
 | [swiftvn](swiftvn/README.md) | Swift.vn (separate site) | Swift language guide in Vietnamese |
 
