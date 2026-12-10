@@ -1,0 +1,52 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+# Site-wide Git Sync configuration for the Engineering Notes site.
+# Each space maps to one top-level folder of this repository.
+# A space's `key` is its permanent identity: change `title`, `path` or
+# `content.directory` freely, but never change a `key` once it is live,
+# or GitBook replaces that space with a new one.
+site:
+  title: Engineering Notes
+  structure:
+    - type: space
+      key: home
+      title: Home
+      path: home
+      default: true
+      content:
+        directory: ./misc
+        language: en
+    - type: space
+      key: everything-distributed
+      title: Everything distributed
+      path: everything-distributed
+      content:
+        directory: ./EverythingDistributed
+        language: en
+    - type: space
+      key: system-design
+      title: System Design
+      path: system-design
+      content:
+        directory: ./SystemDesign
+        language: en
+    - type: space
+      key: programming
+      title: Programming
+      path: programming
+      content:
+        directory: ./Programming
+        language: en
+    - type: space
+      key: ai-ml
+      title: AI/ML
+      path: ai-ml
+      content:
+        directory: ./AI_ML
+        language: en
+    # InterviewPrep is edited in GitBook only and has no folder in this repository.
+    - type: space
+      key: interviewprep
+      title: InterviewPrep
+      path: interviewprep
+      content:
+        directory: null
