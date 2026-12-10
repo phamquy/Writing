@@ -1,16 +1,17 @@
 # Writing
 
-Source for my GitBook pages. Each top-level folder is one GitBook space, synced through Git Sync with that folder as its project directory, so the folder names must not change without repointing the space in GitBook.
+Source for my GitBook site, [Engineering Notes](https://jkorp.gitbook.io/engineering-notes/). Each top-level folder is the project directory of one GitBook space. That binding is set per space in GitBook's Git Sync settings and can only be changed in the GitBook UI, so a folder must not be renamed, added or removed here without changing the space there first: a space whose folder disappears is published empty.
 
 ## Spaces
 
-| Folder | What is in it |
-| --- | --- |
-| [EverythingDistributed](EverythingDistributed/README.md) | Distributed systems: foundations (consistency, ordering, transactions), resilience, streaming and message brokers |
-| [SystemDesign](SystemDesign/README.md) | Design principles, building blocks, storage internals, ad tech and RTB case studies, testing and cost |
-| [AI_ML](AI_ML/README.md) | A2A protocol, agents, LLMs |
-| [Programming](Programming/README.md) | Concurrency, Python, Rust, Java, compilers and LLVM, quantum computing |
-| [swiftvn](swiftvn/README.md) | Swift language guide in Vietnamese |
+| Folder | GitBook space | What is in it |
+| --- | --- | --- |
+| [misc](misc/README.md) | Home (site root) | The site's landing page only |
+| [EverythingDistributed](EverythingDistributed/README.md) | Everything distributed | Distributed systems: foundations (consistency, ordering, transactions), resilience, streaming and message brokers |
+| [SystemDesign](SystemDesign/README.md) | System Design | Design principles, building blocks, storage internals, ad tech and RTB case studies, testing and cost |
+| [Python](Python/README.md) | Programming | Concurrency, Python, Rust, Java, compilers and LLVM, quantum computing. The folder keeps the name `Python` because that is what the space is bound to |
+| [AI_ML](AI_ML/README.md) | AI/ML | A2A protocol, agents, LLMs |
+| [swiftvn](swiftvn/README.md) | Swift.vn (separate site) | Swift language guide in Vietnamese |
 
 [drafts](drafts/README.md) holds unpublished work and is not synced to GitBook.
 
