@@ -1,16 +1,20 @@
 ---
-icon: compass
-title: "What Are Your System Design Principles?"
+title: What Are Your System Design Principles?
 status: draft
-created: 2026-12-03
-last_updated: 2026-12-03
-tags: [system-design, architecture, interviewing]
+created: 2026-12-03T00:00:00.000Z
+last_updated: 2026-12-03T00:00:00.000Z
+icon: compass
+tags:
+  - system-design
+  - architecture
+  - interviewing
 ---
-# What Are Your System Design Principles?
 
-> *Thesis: a design is a set of bets about what will change and what will fail. Principles are not a list of patterns I like; they are the rules I use to place those bets, and to decide which ones I can afford to get wrong.*
+# My system design principles
 
----
+> _Thesis: a design is a set of bets about what will change and what will fail. Principles are not a list of patterns I like; they are the rules I use to place those bets, and to decide which ones I can afford to get wrong._
+
+***
 
 ## 1. The question behind the question
 
@@ -38,7 +42,7 @@ Naming the source of truth settles a surprising number of later questions. It te
 
 ## 5. Assume every call fails, slows down, or happens twice
 
-With the data settled, the fourth rule governs how the pieces talk to each other. A network call has three bad outcomes, not one: it can fail, it can hang, and it can succeed without the caller finding out. A design has to have an answer for all three, and the answers are mostly unglamorous. Every call gets a timeout. Retries get backoff and a limit, because unbounded retries turn a small outage into a large one. Every operation that can be retried is idempotent, because the third outcome guarantees duplicates. Every queue has a bound and a policy for what happens when it is full.
+With the data settled, the fourth rule governs how the pieces talk to each other. A network call has three bad outcomes, not one: it can fail, it can hang, and it can succeed without the caller finding out. A design has to have an answer for all three, and the answers are mostly unglamorous. Every call gets a timeout. Retries get backoff and a limit, because [unbounded retries](#user-content-fn-1 "note")[^1] turn a small outage into a large one. Every operation that can be retried is idempotent, because the third outcome guarantees duplicates. Every queue has a bound and a policy for what happens when it is full.
 
 The slow case deserves special attention because it is the one people forget. A dependency that is down fails fast and trips your alarms. A dependency that is slow holds your threads, fills your queues, and takes you down with it. So I ask of every dependency what happens to me when it is ten times slower than usual, and I design the blast radius so that the failure of one part degrades the system rather than stopping it.
 
@@ -66,7 +70,7 @@ These seven rules are one idea seen from different angles. Numbers tell me what 
 
 That is the answer I would give in the room, and a compressed spoken version of it is in Appendix A. Appendix B turns each rule into the questions I ask during a design review, which is where the principles actually earn their keep.
 
----
+***
 
 ## Appendix A. The ninety-second spoken answer
 
@@ -86,8 +90,12 @@ That is the answer I would give in the room, and a compressed spoken version of 
 
 ## Appendix C. Further reading
 
-- Martin Kleppmann, *Designing Data-Intensive Applications*, for the source-of-truth and derived-data framing behind section 4.
-- Michael Nygard, *Release It!*, for the failure modes and stability patterns behind section 5.
-- Dan McKinley, "Choose Boring Technology," for the cost-of-complexity argument behind section 3.
-- Jeff Bezos, 2015 Amazon shareholder letter, for the reversible versus irreversible decision distinction behind section 8.
-- Michael Nygard, "Documenting Architecture Decisions," for the decision-record practice behind section 6.
+* Martin Kleppmann, _Designing Data-Intensive Applications_, for the source-of-truth and derived-data framing behind section 4.
+* Michael Nygard, _Release It!_, for the failure modes and stability patterns behind section 5.
+* Dan McKinley, "Choose Boring Technology," for the cost-of-complexity argument behind section 3.
+* Jeff Bezos, 2015 Amazon shareholder letter, for the reversible versus irreversible decision distinction behind section 8.
+* Michael Nygard, "Documenting Architecture Decisions," for the decision-record practice behind section 6.
+
+[^1]: When comparing retry rates to total traffic, it’s important to count retries across all requests.  For example, you could say, “x% of requests can be retried across all requests.”  However, people sometimes make statements like, “For this downstream service call, my service is bounded by 2 retries.”\
+    \
+    This isn’t bounded retries.  The number of retries still increases proportionally with the number of requests.  The percentage of retries can be made adaptive, decreasing when latency or failure rate increase, and increasing (with a bound) when failure rate decreases.
